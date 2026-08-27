@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ .Release.Name }}-config
+data:
+  APP_ENV: {{ .Values.app.environment | quote }}
+  LOG_LEVEL: {{ .Values.app.logLevel | quote }}
+  POSTGRES_HOST: {{ .Values.app.postgresHost | quote }}
+  POSTGRES_PORT: {{ .Values.app.postgresPort | quote }}

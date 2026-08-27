@@ -1,0 +1,23 @@
+replicaCount: 3
+
+image: 
+  repository: localhost:5000/system-management-api 
+  tag: v2 
+  pullPolicy: IfNotPresent
+
+service: 
+  type: ClusterIP 
+  port: 8000
+
+app: 
+  environment: development 
+  logLevel: info 
+  postgresHost: postgres
+  postgresPort: "5432"
+
+postgres: 
+  image: postgres:17 
+  port: 5432 
+  database: systemmanagement
+  username: systemmanagement
+  password: devpassword
