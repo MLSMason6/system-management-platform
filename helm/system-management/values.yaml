@@ -11,7 +11,7 @@ service:
 
 app: 
   environment: development 
-  logLevel: info 
+  logLevel: debug 
   postgresHost: postgres
   postgresPort: "5432"
 
