@@ -3,12 +3,14 @@ kind: HelmRelease
 metadata:
   name: system-management
   namespace: system-management
-
 spec:
   interval: 5m
 
   driftDetection:
     mode: enabled
+
+  values:
+    replicaCount: 2
 
   chart:
     spec:
