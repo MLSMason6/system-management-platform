@@ -20,3 +20,4 @@ spec:
         name: system-management-platform
         namespace: flux-system
       interval: 1m
+      reconcileStrategy: Revision
